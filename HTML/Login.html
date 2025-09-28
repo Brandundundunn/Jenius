@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href ="/CSS/Login.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <ul class="sidebar">
+            <li><a href="#" onclick="hideSidebar()"><img src="/Assests/close.png" alt="Image" height="26" width="26"></a></li>
+            <li><a href="/HTML/Homepage.html">Home</a></li>
+            <li><a href="/HTML/Learn.html">Learn</a></li>
+            <li><a href="/HTML/Subscription.html">Subscription</a></li>
+            <li><a href="/HTML/Testinomial.html">Testimony</a></li>
+            <li><a href="/HTML/Register.html">Register/Login</a></li>
+        </ul>
+        <ul>
+            <li><a href="#">Jenius</a></li>
+            <li class="hideOnMobile"><a href="/HTML/Homepage.html">Home</a></li>
+            <li class="hideOnMobile"><a href="/HTML/Learn.html">Learn</a></li>
+            <li class="hideOnMobile"><a href="/HTML/Subscription.html">Subscription</a></li>
+            <li class="hideOnMobile"><a href="/HTML/Testinomial.html">Testimony</a></li>
+            <li class="hideOnMobile"><a href="/HTML/Register.html">Register/Login</a></li>
+            <li onclick=showSidebar()><a href="#"><img src="/Assests/menu.png" alt="Image" height="30" width="30"></a></li>
+        </ul>
+    </nav>
+    
+    <div class="signup">
+        <h1>Sign Up</h1>
+        <h4>Start Learning</h4>
+        <form onsubmit="return validate()">
+            <div>
+                <label for="email">Email: </label>
+                <input type="email" Placeholder="xxxxx@gmail.com" id="email">
+            </div>
+            <div>
+                <label for="pw">Password: </label>
+                <input type="password" Placeholder="Password" id="pw">
+            </div>
+            <button type="submit">Enter</button>
+            <p class="p2">Don't have an account? <a href="/HTML/Register.html">Register here</a></p>
+        </form>
+    </div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-section about">
+            <h2>About Us</h2>
+            <p>Jenius is a platform dedicated to providing quality educational resources to students worldwide. Our mission is to make learning accessible and engaging for everyone.</p>
+        </div>
+        <div class="footer-section links">
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="/HTML/Homepage.html">Home</a></li>
+                <li><a href="/HTML/Learn.html">Learn</a></li>
+                <li><a href="/HTML/Subscription.html">Subscription</a></li>
+                <li><a href="/HTML/Testinomial.html">Testimony</a></li>
+                <li><a href="/HTML/Register.html">Register/Login</a></li>
+            </ul>
+        </div>
+        <div class="footer-section contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@jenius.com</p>
+            <p>Phone: +1 (123) 456-7890</p>
+            <p>Address: 1234 Education Lane, Austin, TX 78701</p>
+        </div>
+        <div class="footer-section social">
+            <h2>Follow Us</h2>
+            <div class="social-links">
+                <a href="#"><img src="/Assests/Facebook.png" alt="Facebook" height="30" width="30"></a>
+                <a href="#"><img src="/Assests/Twitter.png" alt="Twitter" height="30" width="30"></a>
+                <a href="#"><img src="/Assests/Instagram.png" alt="Instagram" height="30" width="30"></a>
+                <a href="#"><img src="/Assests/Linkedin.png" alt="LinkedIn" height="30" width="30"></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2024 Jenius. All Rights Reserved.</p>
+        <p><a href="/Privacy Policy/Privacy.html">Privacy Policy</a> | <a href="/Terms of Service/Terms.html">Terms of Service</a></p>
+    </div>
+</footer>
+
+    <script src="/JavaScript/Login.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,260 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navigation Bar */
+nav{
+    background-color: rgb(226, 225, 225);
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+    
+}
+
+nav ul{
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+nav li{
+    height: 50px;
+
+}
+nav a{
+    height: 100%;
+    padding:0 30px;
+    display: flex;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+nav a:hover{
+    background-color: grey;
+}
+nav li:first-child{
+    margin-right: auto;
+}
+
+
+.sidebar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 999;
+    background-color: rgba(255, 255, 255, 0);
+    backdrop-filter: blur(10px);
+    box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.sidebar li{
+    width:100%;
+}
+.sidebar a{
+    width:100%;
+}
+@media(max-width: 800px){
+    .hideOnMobile{
+        display: none;
+    }
+}
+@media(max-width: 400px){
+    .sidebar{
+        width: 100%;
+    }
+}
+
+/* Register */
+
+body{
+    font-family: 'Roboto', sans-serif;
+    color: rgb(255, 255, 255);
+    background: rgba(0, 0, 0, 0.8) url('/Assests/backgriudn.jpg');
+    /* background-blend-mode: darken; */
+    background-size:cover;
+    background-repeat: no-repeat;
+    display: block;
+}
+
+.signup{
+    width: 360px;
+    margin: 50px auto;
+    backdrop-filter: blur(70px);
+    border-radius: 3px;
+    padding: 20px;
+}
+
+.signup h1, 
+.signup h4{
+    text-align: center;
+    color: rgb(141, 233, 202);
+}
+
+form{
+    width: 300px;
+}
+
+form div{
+    width: 100%;
+}
+
+form label{
+    display: flex;
+    margin-top: 5px;
+    font-size: 18px;
+}
+
+form input{
+    width: 100%;
+    padding: 7px;
+    border: 1px solid gray;
+    border-radius: 3px;
+}
+
+button[type="submit"]{
+    width: 100%;
+    height: 40px;
+    margin-top: 20px;
+    border: none;
+    background-color: aquamarine;
+    color: white;
+    font-size: 18px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover{
+    background-color: darkcyan;
+}
+
+.form-checkbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    margin-left: -15px;
+
+}
+
+.form-checkbox input {
+    margin-right: 0px;
+}
+
+p.p2{
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+p.p2 a{
+    color: rgb(19, 129, 255);
+    text-decoration: underline;
+}
+
+.form-checkbox .terms{
+    font-size: 0.7rem;
+    width: 55rem;
+    margin-left: -10px;
+}
+
+.checkbox{
+    width: 10rem;
+}
+
+
+/* Footer */
+footer{
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.footer-section{
+    flex: 1;
+    min-width: 250px;
+    margin: 10px;
+}
+
+.footer-section h2{
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.footer-section p, .footer-section ul, .footer-section a{
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+.footer-section ul{
+    list-style: none;
+}
+
+.footer-section ul li{
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a{
+    text-decoration: none;
+    color: #ccc;
+}
+
+.footer-section ul li a:hover{
+    color: #fff;
+}
+
+.social-links{
+    display: flex;
+    justify-content: flex-start;
+}
+
+.social-links a {
+    margin-right: 10px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #222;
+    border-top: 1px solid #444;
+}
+
+.footer-bottom a {
+    color: #ccc;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer-bottom a:hover {
+    color: #fff;
+}
+
+@media (max-width: 800px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-section {
+        text-align: center;
+    }
+}

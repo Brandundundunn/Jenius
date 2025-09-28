@@ -1,0 +1,377 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, header {
+    margin: 0;
+    padding: 0;
+}
+
+/* videosection */
+.title h1{
+    font-size: 10vmin;
+    text-align: center;
+}
+
+.line{
+    width: 20vmin;
+    height: 0.5vmin;
+    background: black;
+    margin: 10px auto;
+    margin-bottom: 1.5rem;
+    border-radius: 5px;
+}
+
+body{
+    color: rgb(0, 0, 0);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.full{
+    border: 1px solid green;
+    display: flex;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 8%;
+}
+
+.video-summary-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    border: 1px solid rgb(235, 7, 7);
+    margin-bottom: 1rem;
+}
+
+.video-container{
+    margin-right: 1rem;
+    width: 60%; 
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.objectives{
+    width: auto;
+    margin: 0 1rem;
+    background-color: rgb(242, 235, 235);
+    justify-content: space-between;
+    padding: 1rem;
+    height: auto;
+    border-radius: 10px;
+    flex-direction: row;
+}
+
+.objectives:hover {
+    box-shadow: 0 0 15px rgba(97, 217, 233, 0.863);
+    transform: scale(1.01);
+}
+.topics:hover {
+    box-shadow: 0 0 15px rgba(97, 217, 233, 0.863);
+    transform: scale(1.01);
+}
+.exercises:hover {
+    box-shadow: 0 0 15px rgba(97, 217, 233, 0.863);
+    transform: scale(1.01);
+}
+.profile:hover {
+    box-shadow: 0 0 15px rgba(97, 217, 233, 0.863);
+    transform: scale(1.01);
+}
+
+
+.objectives h2{
+    font-size: 1.5rem;
+    margin-bottom: 0.7rem;
+}
+
+.objectives p{
+    font-size: 1rem;
+    margin-bottom: 0.7rem;
+}
+
+.objectives li{
+    list-style: none;
+    font-size: 0.9rem;
+}
+
+.menu-container{
+    border: 1px solid yellow;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: baseline;
+}
+
+.topics, .exercises{
+    margin-right: 1rem;
+    background-color: rgb(242, 235, 235);
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    height: auto;
+    width: auto;
+    margin-bottom: 1.5rem;
+}
+
+.menu-container h3{
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.menu-container li{
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.menu-container ul{
+    list-style-position: inside;
+    text-decoration: underline;
+    text-decoration-color: blue;
+}
+
+.profile{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    background-color: rgb(242, 235, 235);
+    padding: 1.5rem 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    height: auto;
+    max-width: fit-content;
+}
+
+
+
+.profile h2{
+    font-size: 1.3rem;
+    padding-bottom: 0.5rem;
+}
+
+.profile h3{
+    font-size: 0.9rem;
+    margin: 10px 0;
+}
+
+.profile p{
+    font-size: 0.8rem;
+}
+
+.profile ul{
+    text-align: left;
+    list-style-position: inside;
+}
+
+.profile li{
+    font-size: 0.8rem;
+}
+
+.profile li{
+    text-align: left;
+}
+
+@media (max-width: 800px){
+    .video-summary-container{
+        flex-direction: column;
+        align-items: center;
+    }
+    .video-container{
+        width: 100%;
+        height: 300px;
+    }
+    .profile{
+        display: flex;
+        width: 100%;
+        height: auto;
+    }
+    .profile h2{
+        font-size: 0.9rem;
+    }
+    .profile h3{
+        font-size: 0.8rem;
+    }
+    .profile p{
+        font-size: 0.7rem;
+    }
+    .profile li{
+        font-size: 0.7rem;
+    }
+    .menu-container h3{
+        font-size: 1rem;
+    }
+    .menu-container li{
+        font-size: 0.7rem;
+    }
+}
+
+@media only screen and (max-width: 600px){
+    
+}
+
+/* Navigation Bar */
+nav{
+    background-color: rgb(226, 225, 225);
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+    
+}
+
+nav ul{
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+nav li{
+    height: 50px;
+
+}
+nav a{
+    height: 100%;
+    padding:0 30px;
+    display: flex;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+nav a:hover{
+    background-color: grey;
+}
+nav li:first-child{
+    margin-right: auto;
+}
+
+
+.sidebar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 999;
+    background-color: rgba(255, 255, 255, 0);
+    backdrop-filter: blur(10px);
+    box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.sidebar li{
+    width:100%;
+}
+.sidebar a{
+    width:100%;
+}
+@media(max-width: 800px){
+    .hideOnMobile{
+        display: none;
+    }
+}
+@media(max-width: 400px){
+    .sidebar{
+        width: 100%;
+    }
+}
+
+/* Footer */
+footer{
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.footer-section{
+    flex: 1;
+    min-width: 250px;
+    margin: 10px;
+}
+
+.footer-section h2{
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.footer-section p, .footer-section ul, .footer-section a{
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+.footer-section ul{
+    list-style: none;
+}
+
+.footer-section ul li{
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a{
+    text-decoration: none;
+    color: #ccc;
+}
+
+.footer-section ul li a:hover{
+    color: #fff;
+}
+
+.social-links{
+    display: flex;
+    justify-content: flex-start;
+}
+
+.social-links a{
+    margin-right: 10px;
+}
+
+.footer-bottom{
+    text-align: center;
+    padding: 10px 0;
+    background-color: #222;
+    border-top: 1px solid #444;
+}
+
+.footer-bottom a{
+    color: #ccc;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer-bottom a:hover{
+    color: #fff;
+}
+
+@media (max-width: 800px){
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-section{
+        text-align: center;
+    }
+}

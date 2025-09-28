@@ -1,0 +1,519 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header */
+header {
+    color: rgb(255, 255, 255);
+    padding: 20px 0;
+
+    height: 100vh;
+    width: 100vw;
+    background: rgba(0, 0, 0, 0.8) url('/Assests/Rasing\ hand.jpg');
+    background-blend-mode: darken;
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.header-content h1 {
+    margin: 0;
+    font-size: 10vmin;
+    -webkit-text-stroke-width: 3px;
+} 
+
+.header-content h2 {
+    margin: 0;
+    font-size: 3vmin;
+    -webkit-text-stroke-width: 1px;
+} 
+
+/* About us */
+.title{
+    width: 80%;
+    margin: 80px auto;
+
+}
+.title h1{
+    text-align: center;
+    font-size: 8vmin;
+}
+.line{
+    width: 30vmin;
+    height: 0.5vmin;
+    background: black;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+.title p{
+    font-size: 3vmin;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+/* Our offers */
+.offer h1 {
+    text-align: center;
+    font-size: 8vmin;
+}
+
+#section-3 {
+    overflow: hidden;
+    padding-top: 5em;
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+#row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(282px, 1fr));
+    gap: 25px;
+    justify-content: center;
+    padding: 0 2em;
+}
+
+.image {
+    display: inline-block;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+}
+
+.image img {
+    display: block;
+    width: 100%;
+}
+
+.image-full {
+    display: block;
+    width: 100%;
+    margin: 0 0 1em 0;
+}
+
+.img-title {
+    display: block;
+    padding-bottom: 1em;
+    font-size: 3.8vmin;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+#column21,
+#column22,
+#column23 {
+    text-align: center;
+}
+
+#column21 ul,
+#column22 ul,
+#column23 ul {
+    text-align: justify;
+    margin: 0 auto;
+    max-width: 280px;
+    font-size: 2.8vmin;
+}
+
+
+
+/* Navigation Bar */
+nav{
+    background-color: rgb(226, 225, 225);
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+    
+}
+
+nav ul{
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+nav li{
+    height: 50px;
+
+}
+nav a{
+    height: 100%;
+    padding:0 30px;
+    display: flex;
+    align-items: center;
+    color: black;
+    text-decoration: none;
+}
+nav a:hover{
+    background-color: grey;
+}
+nav li:first-child{
+    margin-right: auto;
+}
+
+
+.sidebar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 999;
+    background-color: rgba(255, 255, 255, 0);
+    backdrop-filter: blur(10px);
+    box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.sidebar li{
+    width:100%;
+}
+.sidebar a{
+    width:100%;
+}
+@media(max-width: 800px){
+    .hideOnMobile{
+        display: none;
+    }
+}
+@media(max-width: 400px){
+    .sidebar{
+        width: 100%;
+    }
+}
+
+/* Subscriptions */
+/* .title{
+    background: rgba(0, 0, 0, 0.8) url('./background2.jpg');
+    background-blend-mode: darken;
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center;
+} */
+
+.subscription{
+    background-color: white;
+    width: 300px;
+    border-radius: 25px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    font-family: sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color:#555555;
+    margin: 15px;
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    transform: scale(1.05);
+
+}
+
+.sub_special{
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    background: #007c64;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2) inset;
+}
+
+.subscription_header1{
+    padding: 25px;
+    background: #009578;
+    color: #ffffff;
+}
+
+.subscription_title,
+.subscription_summary,
+.subscription_price{
+    margin: 0;
+    text-align: center;
+}
+
+.subscription_title{
+    font-size: 4vmin;
+    font-weight: 400;
+}
+
+.subscription_summary{
+    font-size: 2.1vmin;
+    font-weight: 300;
+}
+
+.subscription_price{
+    font-size: 3.2vmin;
+    color: black;
+    font-weight: 400;
+}
+
+.subscription_text{
+    font-size: 1.8vmin;
+    text-align: center;
+    margin: 0 0 10px 0;
+    color: rgb(62, 60, 60);
+}
+
+.subsription_description{
+    padding: 25px;
+}
+
+.subscription_list{
+    padding: 0;
+    margin:0;
+    list-style: none;
+}
+
+.subscription_features{
+    list-style: none;
+    margin: 0;
+    padding-left: 25px;
+    position: relative;
+    font-size: 1.8vmin;
+}
+
+.subscription_features:not(:last-child){
+    margin-bottom: 0.5em;
+}
+
+.subscription_features::before{
+    content:"\2714";
+    color: #009578;
+    left: 0;
+    position: absolute;
+}
+
+.subscription_features_notincluded{
+    position: relative;
+    font-size: 1.8vmin;
+    padding-left: 25px;
+}
+
+.subscription_features_notincluded::before{
+    content: "x";
+    color: #e42121;
+    left: 0;
+    position: absolute;
+}
+
+
+/* Pricing footer */
+.subsciption_footer{
+    padding: 25px;
+    border-top: 1px solid #eeeeee;
+    display: flex;
+    flex-direction: column;
+}
+
+.subsciption_button{
+    display: inline-block;
+    margin: 12px auto;
+    padding: 8px 20px;
+    text-decoration: none;
+    color: #009578;
+    background: #ffffff;
+    border-radius: 5px;
+    border: 1px solid #009578;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    font-weight: bold;
+}
+
+.subsciption_button:hover{
+    background: #009578;
+    color: #ffffff;
+}
+.sub_container{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+@media (max-width: 600px){
+    nav a {
+        padding: 0 1vw;
+    }
+
+    .subscription{
+        width: 100%;
+        max-width: none;
+        margin: 15px 10px;
+    }
+
+    .subscription_title{
+        font-size: 6.5vmin;
+    }
+
+    .subscription_summary{
+        font-size: 3.6vmin;
+    }
+
+    .subscription_price{
+        font-size: 4.6vmin;
+    }
+
+    .subscription_text,
+    .subscription_features,
+    .subscription_features_notincluded{
+        font-size: 3.4vmin;
+    }
+
+    .subscription_footer{
+        padding: 20px;
+    }
+
+    .subscription_button{
+        padding: 6px 16px;
+    }
+
+}
+/* FAQ */
+.faq{
+    min-height: 100vh;
+    width: 70%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.faqtitle h1{
+    text-align: center;
+    font-size: 8vmin;
+
+}
+.line2{
+    width: 10vmin;
+    height: 0.5vmin;
+    background: black;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+.faqtitle h2{
+    text-align: center;
+    font-size: 3vmin;
+}
+
+.faq-container{
+    width: 60%;
+    margin: auto;
+    font-family: Arial, sans-serif;
+    border-top: 1px solid #ddd;
+}
+.faq-item{
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+.faq-header{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.faq-header span{
+    margin-right: 10px;
+    transition: transform 0.3s;
+}
+.faq-header.active span{
+    transform: rotate(180deg);
+}
+.faq-header b{
+    flex-grow: 1;
+}
+.faq-content{
+    display: none;
+    padding: 10px 0;
+}
+
+/* Footer */
+footer{
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.footer-section{
+    flex: 1;
+    min-width: 250px;
+    margin: 10px;
+}
+
+.footer-section h2{
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.footer-section p, .footer-section ul, .footer-section a{
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+.footer-section ul{
+    list-style: none;
+}
+
+.footer-section ul li{
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a{
+    text-decoration: none;
+    color: #ccc;
+}
+
+.footer-section ul li a:hover{
+    color: #fff;
+}
+
+.social-links{
+    display: flex;
+    justify-content: flex-start;
+}
+
+.social-links a{
+    margin-right: 10px;
+}
+
+.footer-bottom{
+    text-align: center;
+    padding: 10px 0;
+    background-color: #222;
+    border-top: 1px solid #444;
+}
+
+.footer-bottom a{
+    color: #ccc;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer-bottom a:hover{
+    color: #fff;
+}
+
+@media (max-width: 800px){
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-section {
+        text-align: center;
+    }
+}
